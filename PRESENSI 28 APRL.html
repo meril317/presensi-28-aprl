@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Data Mahasiswa</title>
+
+<!-- Font Awesome Icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>/* ===== CSS START ===== */
+
+/* reset semua elemen */
+* {
+    margin: 0; /* menghapus margin default browser */
+    padding: 0; /* menghapus padding default browser */
+    box-sizing: border-box; /* supaya width/height lebih stabil */
+}
+
+/* styling body (halaman utama) */
+body {
+    font-family: 'Segoe UI', sans-serif; /* jenis font */
+    height: 100vh; /* tinggi full layar */
+    display: flex; /* gunakan flexbox */
+    justify-content: center; /* posisi horizontal tengah */
+    align-items: center; /* posisi vertical tengah */
+    background: linear-gradient(135deg, #fe4fec, #00f2fe); /* background gradasi */
+}
+
+/* container utama */
+.container {
+    width: 800px; /* lebar container */
+    padding: 30px; /* jarak isi ke tepi */
+    border-radius: 20px; /* sudut melengkung */
+    background: rgba(255,255,255,0.15); /* efek transparan (glass) */
+    backdrop-filter: blur(10px); /* efek blur background */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* bayangan */
+}
+
+/* judul */
+h2 {
+    color: white; /* warna teks */
+    margin-bottom: 20px; /* jarak bawah */
+}
+
+/* grid untuk form */
+.form-grid {
+    display: grid; /* aktifkan grid */
+    grid-template-columns: 1fr 1fr; /* 2 kolom sama besar */
+    gap: 15px; /* jarak antar elemen */
+}
+
+/* elemen full (2 kolom) */
+.full {
+    grid-column: span 2; /* melebar ke 2 kolom */
+}
+
+/* input dan select */
+input, select {
+    padding: 12px; /* jarak dalam */
+    border-radius: 10px; /* sudut */
+    border: none; /* hilangkan border */
+    outline: none; /* hilangkan garis fokus */
+    background: rgba(0,0,0,0.6); /* warna gelap transparan */
+    color: white; /* warna teks */
+}
+/* ===== CSS END ===== */ /* penutup bagian CSS */
+</style> <!-- penutup tag style (walau di sini tidak terlihat pembukanya) -->
+</html> <!-- penutup dokumen HTML -->S
